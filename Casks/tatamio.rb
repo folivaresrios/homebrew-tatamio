@@ -1,6 +1,6 @@
 cask "tatamio" do
-  version "0.24.0"
-  sha256 "af154419a1d9981b9e32ecbb644625dd3fbf70860621fe281738401e35f98c25"
+  version "0.25.0"
+  sha256 "119db6d4d4cb52f9dfd78f213e3e54d9644397ee8af7a9ddda31875ca8c6c93c"
 
   url "https://tatamio.app/downloads/Tatamio-#{version}.dmg"
   name "Tatamio"
