@@ -21,6 +21,7 @@ cask "tatamio" do
   # Contents/Resources/bin/tatamio; el usuario lo instala desde el menú de la app.
   zap trash: [
     "~/.tatami",
+    "~/.tatamio",
     "~/Library/Application Support/app.tatamio",
     "~/Library/Caches/app.tatamio.mac",
     "~/Library/HTTPStorages/app.tatamio.mac",
